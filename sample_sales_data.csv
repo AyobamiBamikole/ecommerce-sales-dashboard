@@ -1,0 +1,241 @@
+Month,Category,Region,Orders,Average Order Value (NGN thousands),Revenue (NGN thousands)
+Jan,Electronics,Lagos,75,22.81,1711.1
+Jan,Electronics,Abuja,75,25.44,1907.95
+Jan,Electronics,Port Harcourt,75,18.84,1413.1
+Jan,Electronics,Ibadan,79,22.53,1779.97
+Jan,Electronics,Kano,74,23.68,1752.39
+Jan,Fashion,Lagos,49,17.94,878.82
+Jan,Fashion,Abuja,52,14.78,768.35
+Jan,Fashion,Port Harcourt,41,11.4,467.42
+Jan,Fashion,Ibadan,49,18.38,900.51
+Jan,Fashion,Kano,47,14.13,663.9
+Jan,Home and Living,Lagos,38,6.19,235.41
+Jan,Home and Living,Abuja,32,12.03,384.85
+Jan,Home and Living,Port Harcourt,41,9.83,403.18
+Jan,Home and Living,Ibadan,37,11.3,418.11
+Jan,Home and Living,Kano,40,7.22,288.64
+Jan,Beauty,Lagos,31,3.79,117.48
+Jan,Beauty,Abuja,6,6.51,39.08
+Jan,Beauty,Port Harcourt,19,10.96,208.27
+Jan,Beauty,Ibadan,32,4.68,149.64
+Jan,Beauty,Kano,34,5.33,181.11
+Feb,Electronics,Lagos,75,22.45,1683.87
+Feb,Electronics,Abuja,77,25.79,1985.77
+Feb,Electronics,Port Harcourt,81,24.38,1975.02
+Feb,Electronics,Ibadan,81,24.77,2006.27
+Feb,Electronics,Kano,71,21.18,1503.87
+Feb,Fashion,Lagos,43,15.94,685.52
+Feb,Fashion,Abuja,45,21.45,965.33
+Feb,Fashion,Port Harcourt,40,11.15,445.91
+Feb,Fashion,Ibadan,53,18.71,991.63
+Feb,Fashion,Kano,51,16.95,864.55
+Feb,Home and Living,Lagos,45,10.27,462.31
+Feb,Home and Living,Abuja,23,8.96,206.06
+Feb,Home and Living,Port Harcourt,42,6.22,261.43
+Feb,Home and Living,Ibadan,34,11.32,384.72
+Feb,Home and Living,Kano,32,12.73,407.25
+Feb,Beauty,Lagos,31,15.3,474.22
+Feb,Beauty,Abuja,32,6.51,208.16
+Feb,Beauty,Port Harcourt,22,5.84,128.45
+Feb,Beauty,Ibadan,34,6.63,225.52
+Feb,Beauty,Kano,26,10.58,275.11
+Mar,Electronics,Lagos,70,22.45,1571.67
+Mar,Electronics,Abuja,61,20.09,1225.24
+Mar,Electronics,Port Harcourt,71,24.58,1745.22
+Mar,Electronics,Ibadan,85,23.28,1978.62
+Mar,Electronics,Kano,78,23.84,1859.3
+Mar,Fashion,Lagos,55,17.12,941.85
+Mar,Fashion,Abuja,49,11.41,559.17
+Mar,Fashion,Port Harcourt,54,15.59,841.73
+Mar,Fashion,Ibadan,57,14.35,818.22
+Mar,Fashion,Kano,62,13.37,828.8
+Mar,Home and Living,Lagos,47,10.9,512.34
+Mar,Home and Living,Abuja,30,7.17,215.11
+Mar,Home and Living,Port Harcourt,33,14.83,489.24
+Mar,Home and Living,Ibadan,41,12.62,517.51
+Mar,Home and Living,Kano,15,12.69,190.33
+Mar,Beauty,Lagos,31,6.68,207.19
+Mar,Beauty,Abuja,22,8.33,183.18
+Mar,Beauty,Port Harcourt,41,5.17,211.89
+Mar,Beauty,Ibadan,23,12.42,285.63
+Mar,Beauty,Kano,23,7.24,166.53
+Apr,Electronics,Lagos,84,19.61,1647.2
+Apr,Electronics,Abuja,85,19.7,1674.88
+Apr,Electronics,Port Harcourt,91,23.34,2124.2
+Apr,Electronics,Ibadan,104,24.18,2514.29
+Apr,Electronics,Kano,96,19.42,1864.66
+Apr,Fashion,Lagos,50,15.41,770.69
+Apr,Fashion,Abuja,67,9.4,629.91
+Apr,Fashion,Port Harcourt,60,16.22,973.11
+Apr,Fashion,Ibadan,65,16.58,1077.8
+Apr,Fashion,Kano,52,12.88,669.73
+Apr,Home and Living,Lagos,27,11.14,300.83
+Apr,Home and Living,Abuja,36,16.62,598.19
+Apr,Home and Living,Port Harcourt,32,11.52,368.54
+Apr,Home and Living,Ibadan,24,9.37,224.86
+Apr,Home and Living,Kano,40,13.03,521.1
+Apr,Beauty,Lagos,42,8.2,344.44
+Apr,Beauty,Abuja,20,9.71,194.14
+Apr,Beauty,Port Harcourt,34,9.81,333.48
+Apr,Beauty,Ibadan,23,11.73,269.87
+Apr,Beauty,Kano,30,10.43,312.98
+May,Electronics,Lagos,95,25.16,2390.31
+May,Electronics,Abuja,86,29.79,2562.09
+May,Electronics,Port Harcourt,86,22.45,1930.31
+May,Electronics,Ibadan,84,27.78,2333.66
+May,Electronics,Kano,85,24.89,2115.77
+May,Fashion,Lagos,62,12.91,800.16
+May,Fashion,Abuja,36,15.34,552.34
+May,Fashion,Port Harcourt,54,12.62,681.5
+May,Fashion,Ibadan,59,16.27,959.76
+May,Fashion,Kano,43,16.0,687.96
+May,Home and Living,Lagos,36,6.11,219.83
+May,Home and Living,Abuja,41,10.42,427.22
+May,Home and Living,Port Harcourt,31,12.12,375.86
+May,Home and Living,Ibadan,42,8.82,370.56
+May,Home and Living,Kano,41,13.6,557.63
+May,Beauty,Lagos,23,9.48,217.95
+May,Beauty,Abuja,30,15.13,453.94
+May,Beauty,Port Harcourt,13,10.42,135.45
+May,Beauty,Ibadan,27,8.03,216.88
+May,Beauty,Kano,46,8.31,382.15
+Jun,Electronics,Lagos,103,22.01,2266.71
+Jun,Electronics,Abuja,87,21.86,1901.89
+Jun,Electronics,Port Harcourt,77,23.52,1811.1
+Jun,Electronics,Ibadan,81,23.94,1939.21
+Jun,Electronics,Kano,65,29.34,1907.15
+Jun,Fashion,Lagos,50,19.67,983.66
+Jun,Fashion,Abuja,43,15.32,658.85
+Jun,Fashion,Port Harcourt,79,11.84,934.99
+Jun,Fashion,Ibadan,38,12.8,486.59
+Jun,Fashion,Kano,56,16.52,925.37
+Jun,Home and Living,Lagos,49,9.78,479.44
+Jun,Home and Living,Abuja,23,9.25,212.76
+Jun,Home and Living,Port Harcourt,48,11.95,573.72
+Jun,Home and Living,Ibadan,20,10.45,209.01
+Jun,Home and Living,Kano,50,16.94,846.76
+Jun,Beauty,Lagos,34,9.26,314.88
+Jun,Beauty,Abuja,19,5.8,110.27
+Jun,Beauty,Port Harcourt,30,9.84,295.29
+Jun,Beauty,Ibadan,35,6.9,241.45
+Jun,Beauty,Kano,19,6.0,114.0
+Jul,Electronics,Lagos,67,25.26,1692.66
+Jul,Electronics,Abuja,57,22.33,1273.01
+Jul,Electronics,Port Harcourt,79,27.9,2204.05
+Jul,Electronics,Ibadan,76,26.34,2001.63
+Jul,Electronics,Kano,73,21.1,1540.31
+Jul,Fashion,Lagos,41,19.03,780.08
+Jul,Fashion,Abuja,55,15.91,874.87
+Jul,Fashion,Port Harcourt,73,14.35,1047.36
+Jul,Fashion,Ibadan,52,15.37,799.1
+Jul,Fashion,Kano,45,21.39,962.68
+Jul,Home and Living,Lagos,46,6.36,292.43
+Jul,Home and Living,Abuja,31,11.84,367.06
+Jul,Home and Living,Port Harcourt,40,6.51,260.41
+Jul,Home and Living,Ibadan,16,4.84,77.38
+Jul,Home and Living,Kano,33,10.25,338.12
+Jul,Beauty,Lagos,30,6.02,180.73
+Jul,Beauty,Abuja,17,2.26,38.49
+Jul,Beauty,Port Harcourt,29,9.44,273.86
+Jul,Beauty,Ibadan,35,10.71,374.7
+Jul,Beauty,Kano,25,12.38,309.53
+Aug,Electronics,Lagos,75,21.35,1601.31
+Aug,Electronics,Abuja,72,21.58,1553.68
+Aug,Electronics,Port Harcourt,59,23.8,1404.34
+Aug,Electronics,Ibadan,78,22.25,1735.23
+Aug,Electronics,Kano,70,24.45,1711.41
+Aug,Fashion,Lagos,61,14.56,888.11
+Aug,Fashion,Abuja,43,12.67,544.81
+Aug,Fashion,Port Harcourt,46,10.65,489.91
+Aug,Fashion,Ibadan,46,14.63,672.89
+Aug,Fashion,Kano,62,17.27,1071.04
+Aug,Home and Living,Lagos,42,8.42,353.5
+Aug,Home and Living,Abuja,39,7.14,278.36
+Aug,Home and Living,Port Harcourt,37,11.81,437.04
+Aug,Home and Living,Ibadan,28,16.55,463.5
+Aug,Home and Living,Kano,39,4.85,189.05
+Aug,Beauty,Lagos,31,7.11,220.44
+Aug,Beauty,Abuja,27,9.73,262.73
+Aug,Beauty,Port Harcourt,30,2.22,66.48
+Aug,Beauty,Ibadan,18,10.65,191.72
+Aug,Beauty,Kano,37,14.04,519.58
+Sep,Electronics,Lagos,90,17.17,1545.01
+Sep,Electronics,Abuja,82,17.58,1441.93
+Sep,Electronics,Port Harcourt,89,24.09,2144.31
+Sep,Electronics,Ibadan,67,29.36,1967.32
+Sep,Electronics,Kano,81,17.66,1430.45
+Sep,Fashion,Lagos,49,12.25,600.3
+Sep,Fashion,Abuja,48,13.05,626.35
+Sep,Fashion,Port Harcourt,58,10.17,590.13
+Sep,Fashion,Ibadan,49,19.89,974.46
+Sep,Fashion,Kano,40,15.08,603.06
+Sep,Home and Living,Lagos,36,8.49,305.51
+Sep,Home and Living,Abuja,39,10.85,423.02
+Sep,Home and Living,Port Harcourt,26,15.84,411.88
+Sep,Home and Living,Ibadan,40,10.05,402.17
+Sep,Home and Living,Kano,29,8.2,237.87
+Sep,Beauty,Lagos,37,7.89,292.07
+Sep,Beauty,Abuja,30,7.78,233.4
+Sep,Beauty,Port Harcourt,32,7.99,255.53
+Sep,Beauty,Ibadan,33,7.78,256.86
+Sep,Beauty,Kano,33,10.35,341.57
+Oct,Electronics,Lagos,75,20.75,1556.55
+Oct,Electronics,Abuja,68,21.11,1435.56
+Oct,Electronics,Port Harcourt,68,25.93,1763.29
+Oct,Electronics,Ibadan,75,28.04,2103.27
+Oct,Electronics,Kano,94,23.41,2200.16
+Oct,Fashion,Lagos,34,13.3,452.2
+Oct,Fashion,Abuja,46,9.98,459.04
+Oct,Fashion,Port Harcourt,45,15.31,688.74
+Oct,Fashion,Ibadan,43,12.14,521.98
+Oct,Fashion,Kano,41,19.8,811.98
+Oct,Home and Living,Lagos,33,8.07,266.17
+Oct,Home and Living,Abuja,31,13.42,415.98
+Oct,Home and Living,Port Harcourt,29,12.0,348.03
+Oct,Home and Living,Ibadan,40,12.8,512.12
+Oct,Home and Living,Kano,45,8.9,400.68
+Oct,Beauty,Lagos,36,5.95,214.37
+Oct,Beauty,Abuja,24,11.92,286.12
+Oct,Beauty,Port Harcourt,33,8.34,275.21
+Oct,Beauty,Ibadan,17,10.02,170.31
+Oct,Beauty,Kano,22,5.56,122.36
+Nov,Electronics,Lagos,88,24.07,2118.41
+Nov,Electronics,Abuja,74,24.42,1806.76
+Nov,Electronics,Port Harcourt,97,21.58,2093.24
+Nov,Electronics,Ibadan,105,25.17,2642.6
+Nov,Electronics,Kano,89,21.32,1897.77
+Nov,Fashion,Lagos,66,9.9,653.15
+Nov,Fashion,Abuja,55,12.55,690.32
+Nov,Fashion,Port Harcourt,59,15.08,889.59
+Nov,Fashion,Ibadan,59,17.85,1053.09
+Nov,Fashion,Kano,61,13.5,823.47
+Nov,Home and Living,Lagos,31,12.72,394.35
+Nov,Home and Living,Abuja,48,14.91,715.58
+Nov,Home and Living,Port Harcourt,35,10.63,372.22
+Nov,Home and Living,Ibadan,42,10.29,432.29
+Nov,Home and Living,Kano,43,5.41,232.71
+Nov,Beauty,Lagos,42,10.29,432.3
+Nov,Beauty,Abuja,45,15.08,678.69
+Nov,Beauty,Port Harcourt,30,8.22,246.75
+Nov,Beauty,Ibadan,34,14.16,481.44
+Nov,Beauty,Kano,16,9.79,156.65
+Dec,Electronics,Lagos,80,15.59,1247.09
+Dec,Electronics,Abuja,75,19.19,1439.1
+Dec,Electronics,Port Harcourt,106,20.73,2197.19
+Dec,Electronics,Ibadan,93,19.84,1845.38
+Dec,Electronics,Kano,101,20.03,2022.77
+Dec,Fashion,Lagos,72,11.47,825.49
+Dec,Fashion,Abuja,51,14.81,755.45
+Dec,Fashion,Port Harcourt,59,18.72,1104.39
+Dec,Fashion,Ibadan,60,10.82,649.26
+Dec,Fashion,Kano,53,12.73,674.48
+Dec,Home and Living,Lagos,50,11.71,585.35
+Dec,Home and Living,Abuja,41,13.16,539.74
+Dec,Home and Living,Port Harcourt,37,10.15,375.43
+Dec,Home and Living,Ibadan,44,15.14,666.16
+Dec,Home and Living,Kano,42,9.5,399.13
+Dec,Beauty,Lagos,23,10.39,239.0
+Dec,Beauty,Abuja,28,9.36,262.2
+Dec,Beauty,Port Harcourt,15,11.46,171.94
+Dec,Beauty,Ibadan,20,6.0,120.03
+Dec,Beauty,Kano,44,4.33,190.52
